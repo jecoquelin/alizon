@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "lecturefichieridentifiants.h": "c",
+        "stdbool.h": "c"
+    }
+}

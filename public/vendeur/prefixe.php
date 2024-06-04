@@ -1,0 +1,4 @@
+<?php
+$prefixe = '../';
+$page = "vendeur" ;
+?>

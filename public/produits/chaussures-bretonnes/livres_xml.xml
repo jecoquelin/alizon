@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<livres>
+   <livre id="2714">
+      <auteur>Bernd Amann et Philippe Rigaux</auteur>
+      <titre>Comprendre XSLT</titre>
+      <genre>Informatique</genre>
+      <publication>18/09/2001</publication>
+      <description>XSLT est aujourd'hui le principal langage dédié à la transformation de données XML. Il est considéré comme un don du ciel par les webmasters qui veulent automatiser la production de sites web, mais aussi par les développeurs qui souhaitent créer et mettre à jour automatiquement toutes sortes de documents, à partir de données issues de n'importe quel point du réseau. À langage unique, livre exceptionnel. Les auteurs, reconnus pour leurs compétences techniques et leur talents de pédagogues, prennent prétexte des applications les plus spectaculaires pour vous éclairer sur tous les concepts dont vous aurez besoin pour manipuler à votre tour les données XML les plus variées.</description>
+   </livre>
+   <livre id="4265">
+      <auteur>Hal Clement</auteur>
+      <titre>Mission Gravité</titre>
+      <genre>Science-Fiction</genre>
+      <publication>09/09/1998</publication>
+      <description>Mesklin est une planète énorme qui tourne sur elle-même à toute vitesse. Un homme y péserait trois fois son poids à l'équateur, neuf cent fois au pôle. Pour étudier les effets des hautes gravités, on a envoyé au pôle une sonde très coûteuse. Seulement elle est en panne. Comment la récupérer ? Curieusement, une vie civilisée s'est développée sur ce monde étrange. Un marin avisé, Barlennan, est prêt à récupérer la sonde, au cours d'un voyage terrifiant où il verra changer son poids. Mais à quel prix ?</description>
+   </livre>
+</livres>

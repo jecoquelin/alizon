@@ -1,0 +1,83 @@
+{
+"vendeurs": {
+    "1" : {
+        "image": "https://alizon.meatman.fr/images/vendeur/photoProfil/1/pdp.png",
+        "nom": "hamard",
+        "raison social" : "Hamard",
+        "nic" : "00013",
+        "code tva": "FR",
+        "cle tva": "00",
+        "siren": "1234567",
+        "numero voie": "",
+        "nom voie": "rue Édouard Branly",
+        "code postal": "22300",
+        "ville": "Lannion",
+        "contact" : "hamard@gmail.c",
+        "presentation" : "Bonjour, je suis un vendeur sympatique et je veux que tout nos clients soit satisfaits des produits que nous vendons.",
+        "note" : 5,
+        "produits": {
+            "1":{
+                "image": "https://alizon.meatman.fr/images/produits/7/1.jpg",
+                "nom": "peluche de jésus",
+                "description": "Une peluche de Jesus parfaite pour tous vos enfants en voie d apprentissage de la vérité vraie.",
+                "prix ttc": 100,
+                "prix ht": 80
+            },
+            "2":{
+                "image": "https://alizon.meatman.fr/images/produits/7/1.jpg",
+                "nom": "peluche de jésus",
+                "description": "Une peluche de Jesus parfaite pour tous vos enfants en voie d apprentissage de la vérité vraie.",
+                "prix ttc": 100,
+                "prix ht": 80
+            },
+            "3":{
+                "image": "https://alizon.meatman.fr/images/produits/7/1.jpg",
+                "nom": "peluche de jésus",
+                "description": "Une peluche de Jesus parfaite pour tous vos enfants en voie d apprentissage de la vérité vraie.",
+                "prix ttc": 100,
+                "prix ht": 80
+            }
+        }
+    },
+
+    "2" : {
+        "image": "https://alizon.meatman.fr/images/vendeur/photoProfil/1/pdp.png",
+        "nom": "hamard",
+        "raison social" : "Hamard",
+        "nic" : "00013",
+        "code tva": "FR",
+        "cle tva": "00",
+        "siren": "1234567",
+        "numero voie": "",
+        "nom voie": "rue Édouard Branly",
+        "code postal": "22300",
+        "ville": "Lannion",
+        "contact" : "hamard@gmail.c",
+        "presentation" : "Bonjour, je suis un vendeur sympatique et je veux que tout nos clients soit satisfaits des produits que nous vendons.",
+        "note" : 5,
+        "produits": {
+            "1":{
+                "image": "https://alizon.meatman.fr/images/produits/7/1.jpg",
+                "nom": "peluche de jésus",
+                "description": "Une peluche de Jesus parfaite pour tous vos enfants en voie d apprentissage de la vérité vraie.",
+                "prix ttc": 100,
+                "prix ht": 80
+            },
+            "2":{
+                "image": "https://alizon.meatman.fr/images/produits/7/1.jpg",
+                "nom": "peluche de jésus",
+                "description": "Une peluche de Jesus parfaite pour tous vos enfants en voie d apprentissage de la vérité vraie.",
+                "prix ttc": 100,
+                "prix ht": 80
+            },
+            "3":{
+                "image": "https://alizon.meatman.fr/images/produits/7/1.jpg",
+                "nom": "peluche de jésus",
+                "description": "Une peluche de Jesus parfaite pour tous vos enfants en voie d apprentissage de la vérité vraie.",
+                "prix ttc": 100,
+                "prix ht": 80
+            }
+        }
+    }
+}
+}

@@ -1,0 +1,6 @@
+Utilisation : simulateur [options]
+Options requises:
+  -m <nombre>       <nombre> maximum de livraisons simultanées
+  -p <nombre>       <nombre> numéro de port utilisé
+  -t <nombre>       <nombre> de secondes que prend un jour à être simulé
+  -i <fichier>      <fichier> transmet le fichier contenant les identifiants et mot de passe          
